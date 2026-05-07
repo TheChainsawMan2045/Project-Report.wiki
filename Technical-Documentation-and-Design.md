@@ -1,5 +1,51 @@
 # Technical Documentation and Design
 
+## Getting Started
+
+### Requirements
+
+Before running the system, make sure the following are installed:
+
+- Python 3.x  
+- PyShark  
+- PostgreSQL  
+- Flask  
+- tshark (Wireshark CLI)
+
+---
+
+### Setup
+
+1. Clone the repository:
+
+2. Install dependencies:
+
+
+3. Set up the PostgreSQL database:
+
+- Create a database  
+- Update connection credentials in the script  
+
+---
+
+### Running the System
+
+1. Start the packet capture script:
+
+2. Start the Flask application:
+
+
+3. Open your browser and go to:
+LocalHost
+
+---
+
+### Notes
+
+- Root/sudo privileges may be required for packet capture  
+- Ensure tshark is installed and accessible  
+- Database must be running before starting the system  
+
 ## System Overview
 
 This system is designed as a pipeline that captures, processes, stores, and visualizes network traffic data in real time.
