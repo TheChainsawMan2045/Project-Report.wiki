@@ -6,7 +6,7 @@ The need for this system was identified based on limitations in traditional netw
 This makes it difficult to analyze network behavior over time or build systems that rely on persistent traffic data.
 
 ## Key Findings
-Through research and development, several key needs were identified:
+Through research and development, several requirements were identified:
 
 - Continuous, automated packet capture  
 - Structured storage of network data  
