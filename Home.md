@@ -8,6 +8,14 @@ This system provides continuous visibility into network activity by capturing li
 
 Unlike traditional tools that require manual inspection, this system enables automated monitoring and persistent data storage for analysis over time.
 
+## Table of Contents
+
+- [Customer Discovery & Validation](Customer-Discovery-&-Validation)
+- [Product & Market](Product-&-Market)
+- [Technical Documentation & Design](Technical-Documentation-&-Design)
+- [Project Management](Project-Management)
+- [Future Work](Future-Work)
+
 ## Key Features
 - Real-time packet capture using PyShark  
 - Multi-interface support  
