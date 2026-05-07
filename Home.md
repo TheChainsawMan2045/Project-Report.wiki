@@ -10,11 +10,12 @@ Unlike traditional tools that require manual inspection, this system enables aut
 
 ## Table of Contents
 
-- [Customer Discovery & Validation](Customer-Discovery-&-Validation)
-- [Product & Market](Product-&-Market)
-- [Technical Documentation & Design](Technical-Documentation-&-Design)
-- [Project Management](Project-Management)
+- [Customer Discovery and Validation](Customer-Discovery-and-Validation)
 - [Future Work](Future-Work)
+- [Product and Market](Product-&-Market)
+- [Project Management](Project-Management)
+- [Technical Documentation and Design](Technical-Documentation-and-Design)
+
 
 ## Key Features
 - Real-time packet capture using PyShark  
