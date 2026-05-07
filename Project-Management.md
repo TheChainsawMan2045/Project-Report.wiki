@@ -15,6 +15,10 @@ This project was completed in stages, with each milestone building on the previo
 
 ## Contribution Evidence
 
+<img width="950" height="171" alt="Screenshot 2026-05-07 112254" src="https://github.com/user-attachments/assets/71485fa6-1d84-4ff6-96be-fee9a368f72e" />
+<img width="958" height="98" alt="Screenshot 2026-05-07 112226" src="https://github.com/user-attachments/assets/100065a6-aeec-42ad-9df3-b56d36f44d39" />
+
+
 The commit history shows how the project developed over time.
 
 Some of the main contributions include:
