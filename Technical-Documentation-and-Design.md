@@ -50,7 +50,7 @@ This led to the need for structured storage and further system development.
 ###  Milestone 2 – Data Storage Pipeline
 
 **Implementation:**
-- Designed PostgreSQL schema  
+- PostgreSQL schema  
 - Implemented queue-based buffering  
 - Added batch insertion using `execute_values`  
 
