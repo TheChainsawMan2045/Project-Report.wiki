@@ -1,7 +1,7 @@
 # Real-Time Network Traffic Monitoring System
 
 ## Mission Statement
-This project aims to design and implement a real-time network monitoring system that captures, processes, stores, and visualizes network traffic data in a structured and scalable way.
+The goal of this project is to create and deploy a real-time network monitoring system that collects, organizes, stores, and displays network traffic data in a scalable and organized manner.
 
 ## Overview
 This system provides continuous visibility into network activity by capturing live packets, transforming them into structured data, storing them securely in a database, and displaying them through a user-friendly interface.
