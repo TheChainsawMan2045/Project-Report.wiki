@@ -11,8 +11,7 @@ This allows users to analyze network behavior over time, making it more efficien
 The primary users of this system include:
 
 - Students learning Cyber Security  
-- Developers working with network-based applications  
-- System administrators who need lightweight monitoring tools  
+- System administrators who need monitoring tools  
 
 These users benefit from having a system that simplifies packet analysis and provides persistent, structured data without requiring complex setup or manual inspection.
 
