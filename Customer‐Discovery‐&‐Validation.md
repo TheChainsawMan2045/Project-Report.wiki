@@ -1,7 +1,7 @@
 # Customer Discovery & Validation
 
 ## Problem Identification
-The need for this system was identified based on limitations in traditional network analysis tools such as Wireshark. While these tools are effective for packet inspection, they require manual interaction and do not provide continuous monitoring or long-term data storage.
+The need for this system was identified based on limitations in traditional network analysis tools.
 
 This makes it difficult to analyze network behavior over time or build systems that rely on persistent traffic data.
 
@@ -14,23 +14,19 @@ Through research and development, several key needs were identified:
 - Improved accessibility through visualization  
 
 ## Validation
-The solution was validated through the successful implementation of the system, including:
+The solution was validated through the successful implementation of the system including:
 
 - Capturing live network traffic in real time  
 - Storing packet data in a structured database  
 - Displaying data through a graphical user interface  
 - Supporting multiple network interfaces  
 
-These features demonstrate that the system addresses the identified limitations.
+## Analysis
+Initially, the project focused only on capturing network packets. However, raw packet capture alone is not sufficient for a true analysis.
 
-## Analysis & Evolution
-Initially, the project focused only on capturing network packets. However, it became clear that raw packet capture alone was not sufficient for meaningful analysis.
-
-As a result, the system evolved to include:
+As a result, the system includes:
 
 - Database integration for persistent storage  
 - A web-based GUI for improved usability  
 - Multi-interface support for broader monitoring  
 - Performance improvements through queue buffering and batch processing  
-
-This evolution reflects a shift from a basic tool to a more complete and scalable network monitoring system.
