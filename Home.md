@@ -15,3 +15,7 @@ Unlike traditional tools that require manual inspection, this system enables aut
 - Batch database insertion for performance  
 - SSL-secured PostgreSQL database  
 - Flask-based GUI for visualization  
+
+## System Pipeline
+<img width="733" height="999" alt="Screenshot 2026-05-06 110039" src="https://github.com/user-attachments/assets/78edeead-08f7-4b70-a424-78cda764aa13" />
+<img width="744" height="294" alt="Screenshot 2026-05-06 110124" src="https://github.com/user-attachments/assets/89271e36-b8b4-4a6e-8809-d096e04ca37d" />
