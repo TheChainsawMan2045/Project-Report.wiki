@@ -17,3 +17,4 @@ Unlike traditional tools that require manual inspection, this system enables aut
 - Flask-based GUI for visualization  
 
 ## System Pipeline
+<img width="950" height="171" alt="Screenshot 2026-05-07 112254" src="https://github.com/user-attachments/assets/11de1a34-1a74-4e88-b5ca-d3a813fe3926" />
